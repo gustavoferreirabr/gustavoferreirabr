@@ -106,11 +106,13 @@
     </td>
     <td width="420" valign="top">
       <h3>🧱 Engenharia-de-Dados</h3>
-      <p>Estudos e projetos de engenharia de dados em <b>Jupyter Notebook</b>, com Databricks, Spark e SQL.</p>
+      <p>Projeto de engenharia de dados desenvolvido em <b>Python</b> com <b>Pandas</b> e <b>Jupyter Notebook</b> para tratamento e análise dos dados, com <b>HTML</b> e <b>CSS</b> na apresentação dos resultados.</p>
       <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
         <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
       </p>
       <a href="https://github.com/gustavoferreirabr/Engenharia-de-Dados">
         <img src="https://img.shields.io/badge/Ver%20projeto-30363D?style=for-the-badge&logo=github&logoColor=white"/>
