@@ -1,66 +1,128 @@
-<!-- BANNER MINIMALISTA -->
+<!-- ========================= -->
+<!-- BANNER -->
+<!-- ========================= -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=160&section=header&text=Gustavo%20Ferreira&fontSize=44&fontColor=F0F6FC&fontAlignY=42&desc=Dados%20%E2%80%A2%20Business%20Intelligence%20%E2%80%A2%20IA%20Aplicada&descSize=16&descColor=8B949E&descAlignY=66" width="100%"/>
+  <img src="assets/banner.svg" width="100%" />
 </p>
 
-<!-- LINKS SOCIAIS DISCRETOS -->
+<!-- ========================= -->
+<!-- CONTACT -->
+<!-- ========================= -->
+
 <p align="center">
   <a href="https://www.linkedin.com/in/gustavo-ferreira-barbosa-16aaab229/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
   </a>
-  &nbsp;
+
   <a href="mailto:gustavoferreirabarbosa13@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=F0F6FC"/>
+    <img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=F0F6FC" />
   </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=gustavoferreirabr&style=for-the-badge&color=0D1117&labelColor=0D1117&label=VIEWS"/>
+
+  <img src="https://komarev.com/ghpvc/?username=gustavoferreirabr&style=for-the-badge&color=0D1117&labelColor=0D1117&label=PROFILE+VIEWS" />
 </p>
 
-<br/>
+---
 
-<!-- BIO CURTA -->
-<p align="center">
-  Analista de Dados na <b>Decolar</b> • Formado em <b>ADS (2025)</b><br/>
-  <sub>Transformo dados operacionais em dashboards, KPIs e automações inteligentes.</sub>
-</p>
+## 👋 Sobre mim
 
-<br/>
+💼 Analista de Dados na **Decolar**
 
-<!-- TODOS OS ÍCONES NO EXATO ESTILO WIDGET (APENAS SUA STACK) -->
-<p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=databricks,spark,python,pandas,jupyter,postgresql,mysql,mssql&theme=dark&perline=8" />
-</p>
+🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas (2025)**
 
-<p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,looker,metabase,excel,googlesheets,appsscript,anthropic&theme=dark&perline=7" />
-</p>
+📊 Especializado em **Analytics, Engenharia de Dados e Automação de Processos**
 
-<br/><br/>
+🤖 Explorando continuamente soluções com **IA Generativa e Automação Inteligente**
 
-<!-- PROJETOS EM CARDS NATIVOS (PINS) -->
-<h3 align="center">Projetos em Destaque</h3>
+Transformando dados operacionais em dashboards, KPIs, pipelines e soluções orientadas a dados.
 
-<p align="center">
-  <a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavoferreirabr&repo=Global-Flight-Data-BI&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&icon_color=8B949E&text_color=8B949E"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/gustavoferreirabr/Engenharia-de-Dados">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gustavoferreirabr&repo=Engenharia-de-Dados&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&icon_color=8B949E&text_color=8B949E"/>
-  </a>
-</p>
+---
 
-<br/>
+# 🚀 Tech Stack
 
-<!-- MÉTRICAS E ATIVIDADE -->
-<h3 align="center">Atividade</h3>
+<table>
+<tr>
 
-<p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=gustavoferreirabr&show_icons=true&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&count_private=true"/>
-  &nbsp;
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavoferreirabr&layout=compact&theme=github_dark&bg_color=0D1117&border_color=21262D&title_color=58A6FF&text_color=8B949E"/>
-</p>
+<td valign="top" width="50%">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gustavoferreirabr&bg_color=0D1117&color=8B949E&line=58A6FF&point=F0F6FC&area=true&area_color=1F6FEB&hide_border=true" width="92%"/>
+### ⚙️ Data Engineering
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=databricks,spark,python,pandas,jupyter,appsscript&theme=dark" />
+
+</td>
+
+<td valign="top" width="50%">
+
+### 📊 Analytics & BI
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,looker,metabase,excel,googlesheets&theme=dark" />
+
+</td>
+
+</tr>
+
+<tr>
+
+<td valign="top">
+
+### 🗄️ Databases
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,mssql&theme=dark" />
+
+</td>
+
+<td valign="top">
+
+### 🤖 AI Tools
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=anthropic,gemini,cursor,coplaywright&theme=dark" />
+
+<br>
+
+<sub>
+Claude • Gemini • GitHub Copilot • Microsoft Copilot
+</sub>
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# 📌 Projetos em Destaque
+
+<table>
+<tr>
+
+<td align="center" width="50%">
+
+<a href="https://github.com/gustavoferreirabr/Engenharia-de-Dados">
+<img src="assets/engenharia-dados.jpg" width="100%" />
+</a>
+
+### Engenharia de Dados
+
+Pipeline Medalhão (Bronze, Silver e Gold) utilizando Google Sheets, Apps Script e boas práticas de Engenharia de Dados.
+
+</td>
+
+<td align="center" width="50%">
+
+<a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI">
+<img src="assets/global-flight-bi.jpg" width="100%" />
+</a>
+
+### Global Flight Data BI
+
+Dashboard em Power BI focado em análise de custos, rotas, desempenho operacional e indicadores estratégicos.
+
+</td>
+
+</tr>
+</table>
+
+---
+  </i>
 </p>
