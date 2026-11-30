@@ -3,7 +3,7 @@
 <!-- ========================= -->
 
 <p align="center">
-  <img src="assets/banne.svg" width="100%" />
+  <img src="assets/banner-svg.svg" width="100%" />
 </p>
 
 <!-- ========================= -->
