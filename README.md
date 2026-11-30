@@ -1,3 +1,4 @@
+
 <!-- ========================= -->
 <!-- BANNER -->
 <!-- ========================= -->
@@ -38,6 +39,10 @@ Transformando dados operacionais em dashboards, KPIs, pipelines e soluções ori
 
 ---
 
+<!-- ========================= -->
+<!-- TECH STACK -->
+<!-- ========================= -->
+
 # 🚀 Tech Stack
 
 <table>
@@ -47,7 +52,7 @@ Transformando dados operacionais em dashboards, KPIs, pipelines e soluções ori
 
 ### ⚙️ Data Engineering
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=databricks,spark,python,pandas,jupyter,appsscript&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=databricks,spark,python,pandas,jupyter,googleappsscript&theme=dark" />
 
 </td>
 
@@ -55,7 +60,11 @@ Transformando dados operacionais em dashboards, KPIs, pipelines e soluções ori
 
 ### 📊 Analytics & BI
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,looker,metabase,excel,googlesheets&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=pbi,looker,metabase,excel&theme=dark" />
+
+<br>
+
+<sub>Google Sheets</sub>
 
 </td>
 
@@ -63,19 +72,19 @@ Transformando dados operacionais em dashboards, KPIs, pipelines e soluções ori
 
 <tr>
 
-<td valign="top">
+<td valign="top" width="50%">
 
 ### 🗄️ Databases
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,mssql&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,sqlserver&theme=dark" />
 
 </td>
 
-<td valign="top">
+<td valign="top" width="50%">
 
 ### 🤖 AI Tools
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=anthropic,gemini,cursor,coplaywright&theme=dark" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,gemini,githubcopilot,microsoftcopilot&theme=dark" />
 
 <br>
 
@@ -86,10 +95,13 @@ Claude • Gemini • GitHub Copilot • Microsoft Copilot
 </td>
 
 </tr>
-
 </table>
 
 ---
+
+<!-- ========================= -->
+<!-- PROJECTS -->
+<!-- ========================= -->
 
 # 📌 Projetos em Destaque
 
@@ -124,5 +136,3 @@ Dashboard em Power BI focado em análise de custos, rotas, desempenho operaciona
 </table>
 
 ---
-  </i>
-</p>
