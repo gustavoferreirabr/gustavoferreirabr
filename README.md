@@ -27,7 +27,7 @@
 
 ## 👋 Sobre mim
 
-💼 Analista de Dados na **Decolar**
+💼 Analista de Qualidade na **Decolar**
 
 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas (2025)**
 
