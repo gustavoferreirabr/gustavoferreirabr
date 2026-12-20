@@ -108,7 +108,7 @@ def header():
 {text(80, 57, "~/gustavoferreirabr  ·  disponível  ·  Brasil", 12.5, MUTED, MONO, 400, "start", 'letter-spacing="1.5"')}
 
 <g clip-path="url(#rv)">
-{text(58, 150, "Gustavo Ferreira", 86, "url(#name)", SANS, 800, "start", 'letter-spacing="-2"')}
+{text(58, 150, "Gustavo Ferreira", 62, "url(#name)", SANS, 800, "start", 'letter-spacing="-2"')}
 </g>
 <rect x="62" y="170" width="0" height="4" rx="2" fill="{VIOLET}"><animate attributeName="width" from="0" to="120" dur=".9s" begin=".9s" fill="freeze"/></rect>
 <rect x="188" y="170" width="0" height="4" rx="2" fill="{CYAN}"><animate attributeName="width" from="0" to="36" dur=".6s" begin="1.3s" fill="freeze"/></rect>
