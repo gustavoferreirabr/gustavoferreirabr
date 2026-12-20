@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="430" height="230" role="img">
+<title>Global Flight Data BI: Dashboard de vendas aéreas com faturamento, ticket médio, rotas, companhias e classes.</title>
+
+<defs><clipPath id="c"><rect width="430" height="230" rx="12"/></clipPath>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#22d3ee" stop-opacity=".16"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="229" rx="12" fill="#11131b" stroke="#23273a"/>
+<rect width="430" height="230" rx="12" fill="url(#gl)"/>
+<g clip-path="url(#c)"><rect x="-160" y="0" width="160" height="3" fill="url(#t)"><animate attributeName="x" values="-160;430;430" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect></g>
+<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#22d3ee" text-anchor="start" letter-spacing="2.5">POWER BI · DAX · STAR SCHEMA</text>
+
+<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6e7ee" text-anchor="start" >Global Flight Data BI</text>
+<text x="24" y="104" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#7d8197" text-anchor="start" >Dashboard de vendas aéreas com faturamento,</text><text x="24" y="124" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#7d8197" text-anchor="start" >ticket médio, rotas, companhias e classes.</text>
+<rect x="24" y="190" width="74" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><text x="61.0" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#22d3ee" text-anchor="middle" >Power BI</text><rect x="106" y="190" width="40" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><text x="126.0" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#22d3ee" text-anchor="middle" >DAX</text><rect x="154" y="190" width="95" height="24" rx="12" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><text x="201.5" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#22d3ee" text-anchor="middle" >Power Query</text>
+
+</svg>

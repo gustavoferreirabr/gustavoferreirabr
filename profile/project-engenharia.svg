@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="430" height="230" role="img">
+<title>Engenharia de Dados: Projeto de engenharia de dados com tratamento e análise de bases em Python.</title>
+
+<defs><clipPath id="c"><rect width="430" height="230" rx="12"/></clipPath>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#4ade80" stop-opacity="0"/><stop offset=".5" stop-color="#4ade80"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#4ade80" stop-opacity=".16"/><stop offset="1" stop-color="#4ade80" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="229" rx="12" fill="#11131b" stroke="#23273a"/>
+<rect width="430" height="230" rx="12" fill="url(#gl)"/>
+<g clip-path="url(#c)"><rect x="-160" y="0" width="160" height="3" fill="url(#t)"><animate attributeName="x" values="-160;430;430" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect></g>
+<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#4ade80" text-anchor="start" letter-spacing="2.5">PYTHON · PANDAS · JUPYTER</text>
+
+<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6e7ee" text-anchor="start" >Engenharia de Dados</text>
+<text x="24" y="104" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#7d8197" text-anchor="start" >Projeto de engenharia de dados com tratamento</text><text x="24" y="124" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#7d8197" text-anchor="start" >e análise de bases em Python.</text>
+<rect x="24" y="190" width="60" height="24" rx="12" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="54.0" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#4ade80" text-anchor="middle" >Python</text><rect x="92" y="190" width="60" height="24" rx="12" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="122.0" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#4ade80" text-anchor="middle" >Pandas</text><rect x="160" y="190" width="67" height="24" rx="12" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".45"/><text x="193.5" y="206.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#4ade80" text-anchor="middle" >Jupyter</text>
+
+</svg>
