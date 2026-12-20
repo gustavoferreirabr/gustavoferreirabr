@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/gustavoferreira-barbosa-16aaab229"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/gustavo-ferreira-barbosa-16aaab229"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
 <a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI"><img src="https://img.shields.io/badge/PROJETO%20POWER%20BI-11131b?style=for-the-badge&logo=powerbi&logoColor=22d3ee" alt="Projeto Power BI" /></a>
 <a href="[LINK_CURRICULO_PDF]"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-a78bfa?style=for-the-badge&logo=readdotcv&logoColor=0a0b10" alt="Baixar currículo em PDF" /></a>
 
@@ -34,14 +34,14 @@
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,sqlite,jupyter,pandas,git,github&theme=dark&perline=12" alt="Python, JavaScript, PostgreSQL, MySQL, SQLite, Jupyter, Pandas, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,sqlite,git,github&theme=dark&perline=12" alt="Python, JavaScript, PostgreSQL, MySQL, SQLite, Git e GitHub" />
 </p>
 
 ◆ **LINGUAGENS**<br>
 <kbd>Python</kbd> <kbd>SQL</kbd> <kbd>JavaScript</kbd> <kbd>DAX</kbd>
 
 ◆ **DADOS E BI**<br>
-<kbd>Power BI</kbd> <kbd>Looker Studio</kbd> <kbd>Metabase</kbd> <kbd>Pytest</kbd> <kbd>ETL</kbd> <kbd>Modelagem Dimensional</kbd>
+<kbd>Power BI</kbd> <kbd>Looker Studio</kbd> <kbd>Metabase</kbd> <kbd>Pandas</kbd> <kbd>Jupyter</kbd> <kbd>Pytest</kbd> <kbd>ETL</kbd> <kbd>Modelagem Dimensional</kbd>
 
 ◆ **BIG DATA**<br>
 <kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>Delta Lake</kbd>
@@ -76,7 +76,7 @@
 
 <p><em>Aberto a oportunidades em análise de dados, BI e engenharia de dados.</em></p>
 
-<a href="https://www.linkedin.com/in/gustavoferreira-barbosa-16aaab229">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/gustavo-ferreira-barbosa-16aaab229">LinkedIn</a> ·
 <a href="[LINK_CURRICULO_PDF]">Currículo (PDF)</a> ·
 <a href="https://github.com/gustavoferreirabr?tab=repositories">Repositórios</a>
 
