@@ -1,138 +1,87 @@
+<div align="center">
 
-<!-- ========================= -->
-<!-- BANNER -->
-<!-- ========================= -->
+<img src="profile/header.svg" width="100%" alt="Gustavo Ferreira, Analista de Dados e BI" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/gustavoferreira-barbosa-16aaab229"><img src="https://img.shields.io/badge/LINKEDIN-11131b?style=for-the-badge&logo=linkedin&logoColor=a78bfa" alt="LinkedIn" /></a>
+<a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI"><img src="https://img.shields.io/badge/PROJETO%20POWER%20BI-11131b?style=for-the-badge&logo=powerbi&logoColor=22d3ee" alt="Projeto Power BI" /></a>
+<a href="[LINK_CURRICULO_PDF]"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-a78bfa?style=for-the-badge&logo=readdotcv&logoColor=0a0b10" alt="Baixar currículo em PDF" /></a>
+
+</div>
+
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
 <p align="center">
-  <img src="assets/banner-svg.svg" width="100%" />
+  <img src="profile/about-card.svg" width="880" alt="Analista de dados com experiência em operações, transformando controles manuais em indicadores, dashboards e automações." />
 </p>
 
-<!-- ========================= -->
-<!-- CONTACT -->
-<!-- ========================= -->
+## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos em destaque" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-ferreira-barbosa-16aaab229/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-  </a>
-
-  <a href="mailto:gustavoferreirabarbosa13@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=F0F6FC" />
-  </a>
-
-  <img src="https://komarev.com/ghpvc/?username=gustavoferreirabr&style=for-the-badge&color=0D1117&labelColor=0D1117&label=PROFILE+VIEWS" />
+  <a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI"><img src="profile/project-flight.svg" width="49%" alt="Global Flight Data BI: dashboard em Power BI para faturamento, volumetria e rotas aéreas" /></a>
+  <a href="https://github.com/gustavoferreirabr/Engenharia-de-Dados"><img src="profile/project-engenharia.svg" width="49%" alt="Engenharia de Dados: pipeline com camadas e tabelas resumidas, em Jupyter Notebook" /></a>
 </p>
 
----
+<p align="center"><sub>Projetos de portfólio com dados fictícios, criados para estudo.</sub></p>
 
-## 👋 Sobre mim
+## <img src="profile/title-building.svg" width="880" alt="03 / Em construção" />
 
-💼 Analista de Qualidade na **Decolar**
+<p align="center">
+  <a href="https://github.com/gustavoferreirabr/databricks-varejo-pipeline"><img src="profile/project-databricks.svg" width="49%" alt="Databricks Varejo Pipeline: PySpark, SQL e Delta Lake em arquitetura medalhão" /></a>
+</p>
 
-🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas (2025)**
+## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
 
-📊 Especializado em **Analytics, Engenharia de Dados e Automação de Processos**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,sqlite,jupyter,pandas,git,github&theme=dark&perline=12" alt="Python, JavaScript, PostgreSQL, MySQL, SQLite, Jupyter, Pandas, Git e GitHub" />
+</p>
 
-🤖 Explorando continuamente soluções com **IA Generativa e Automação Inteligente**
+◆ **LINGUAGENS**<br>
+<kbd>Python</kbd> <kbd>SQL</kbd> <kbd>JavaScript</kbd> <kbd>DAX</kbd>
 
-Transformando dados operacionais em dashboards, KPIs, pipelines e soluções orientadas a dados.
+◆ **DADOS E BI**<br>
+<kbd>Power BI</kbd> <kbd>Looker Studio</kbd> <kbd>Metabase</kbd> <kbd>Pytest</kbd> <kbd>ETL</kbd> <kbd>Modelagem Dimensional</kbd>
 
----
+◆ **BIG DATA**<br>
+<kbd>PySpark</kbd> <kbd>Databricks</kbd> <kbd>Delta Lake</kbd>
 
-<!-- ========================= -->
-<!-- TECH STACK -->
-<!-- ========================= -->
+◆ **BANCOS DE DADOS**<br>
+<kbd>PostgreSQL</kbd> <kbd>MySQL</kbd> <kbd>SQL Server</kbd> <kbd>Google Sheets</kbd>
 
-# 🚀 Tech Stack
+◆ **AUTOMAÇÃO E IA**<br>
+<kbd>Google Apps Script</kbd> <kbd>Agentes de IA</kbd>
 
-<table>
-<tr>
+◆ **FERRAMENTAS**<br>
+<kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Excel</kbd>
 
-<td valign="top" width="50%">
+## <img src="profile/title-stats.svg" width="880" alt="05 / Atividade" />
 
-### ⚙️ Data Engineering
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+</p>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=databricks,spark,python,pandas,jupyter,googleappsscript&theme=dark" />
+## <img src="profile/title-contact.svg" width="880" alt="06 / Contato" />
 
-</td>
+<div align="center">
 
-<td valign="top" width="50%">
+<p><em>Aberto a oportunidades em análise de dados, BI e engenharia de dados.</em></p>
 
-### 📊 Analytics & BI
+<a href="https://www.linkedin.com/in/gustavoferreira-barbosa-16aaab229">LinkedIn</a> ·
+<a href="[LINK_CURRICULO_PDF]">Currículo (PDF)</a> ·
+<a href="https://github.com/gustavoferreirabr?tab=repositories">Repositórios</a>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pbi,looker,metabase,excel&theme=dark" />
+<br/><br/>
 
-<br>
+<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
 
-<sub>Google Sheets</sub>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td valign="top" width="50%">
-
-### 🗄️ Databases
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,sqlserver&theme=dark" />
-
-</td>
-
-<td valign="top" width="50%">
-
-### 🤖 AI Tools
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,gemini,githubcopilot,microsoftcopilot&theme=dark" />
-
-<br>
-
-<sub>
-Claude • Gemini • GitHub Copilot • Microsoft Copilot
-</sub>
-
-</td>
-
-</tr>
-</table>
-
----
-
-<!-- ========================= -->
-<!-- PROJECTS -->
-<!-- ========================= -->
-
-# 📌 Projetos em Destaque
-
-<table>
-<tr>
-
-<td align="center" width="50%">
-
-<a href="https://github.com/gustavoferreirabr/Engenharia-de-Dados">
-<img src="assets/engenharia-dados.jpg" width="100%" />
-</a>
-
-### Engenharia de Dados
-
-Pipeline Medalhão (Bronze, Silver e Gold) utilizando Google Sheets, Apps Script e boas práticas de Engenharia de Dados.
-
-</td>
-
-<td align="center" width="50%">
-
-<a href="https://github.com/gustavoferreirabr/Global-Flight-Data-BI">
-<img src="assets/global-flight-bi.jpg" width="100%" />
-</a>
-
-### Global Flight Data BI
-
-Dashboard em Power BI focado em análise de custos, rotas, desempenho operacional e indicadores estratégicos.
-
-</td>
-
-</tr>
-</table>
-
----
+</div>
