@@ -34,7 +34,7 @@
 ## <img src="profile/title-stack.svg" width="880" alt="04 / Tecnologias" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,sqlite,git,github&theme=dark&perline=12" alt="Python, JavaScript, PostgreSQL, MySQL, SQLite, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,js,postgres,mysql,sqlite,git,github,html,css,gcp,obsidian&theme=dark&perline=12" alt="Python, JavaScript, PostgreSQL, MySQL, SQLite, Git, GitHub, HTML, CSS, Google Cloud e Obsidian" />
 </p>
 
 ◆ **LINGUAGENS**<br>
